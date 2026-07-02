@@ -1,0 +1,907 @@
+/* --- 1. Variables y Reseteo General --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-color: #2C110D;   /* Marrón Oscuro */
+    --bg-color: #F2F2F2; 
+    --font-titles: 'Poppins', sans-serif;
+    --font-body: 'Roboto', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--primary-color);
+    font-family: var(--font-body);
+    line-height: 1.6;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+/* --- 2. Estilos Comunes de Texto --- */
+h1, h2, h3, h4 {
+    font-family: var(--font-titles);
+    letter-spacing: 1 px;
+    font-weight: 700;
+}
+
+
+h2 {
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 0.5rem;
+}
+
+.section-subtitle {
+    text-align: center;
+    font-size: 1.1rem;
+    margin-bottom: 3rem;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Contenedores temporales para simular imágenes */
+.circle-placeholder, .square-placeholder, .accessory-placeholder, .product-image-placeholder {
+    background-color: var(--primary-color);
+    opacity: 0.85;
+}
+
+/* --- 3. Header y Navegación --- */
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem 8%;
+    position: absolute;
+box-sizing: border-box;
+    width: 100%;
+    background-color: transparent;
+    z-index: 100;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    font-family: var(--font-titles);
+    font-size: 1.8rem;
+    color: var(--primary-color);
+}
+
+.nav-bar ul {
+    display: flex;
+    list-style: none;
+}
+
+.logo img {
+height: 35px;
+width: auto;
+}
+
+.nav-bar ul li {
+    margin-left: 2.5rem;
+}
+
+.nav-bar ul li a {
+    text-decoration: none;
+    color: var(--primary-color);
+    font-family: var(--font-titles);
+    font-size: 1.2rem;
+    transition: opacity 0.3s;
+    white-space: nowrap;
+}
+
+.nav-bar ul li a:hover {
+    opacity: 0.7;
+}
+
+/* --- 4. Sección Hero --- */
+.hero-product-img {
+    position:absolute;
+    right: 500px;
+    bottom: 0px;
+    height: 520px;
+    width: auto;
+    z-index: 15;
+}
+
+.hero-section {
+    position: relative;
+    width: 100%;
+    min-height: 100vh; 
+    background: url('fondo-hero.png') center center / cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding-left: 8%;
+    box-sizing: border-box;
+}
+
+.hero-content {
+    max-width: 100%;
+    width: 100%;
+    text-align: left;
+    z-index: 5;
+}
+
+.hero-content h1 {
+    font-family: var(--font-titles);
+    font-weight: 900;
+    font-size: clamp (3.5rem, 6vw, 5.5rem);
+    text-transform: uppercase;
+    line-height: 1.0;
+    margin-bottom: 1.5rem;
+    text-align: left; 
+    display: block;
+    color: #FDFBFB;
+
+
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    max-width: 480px;
+    text-align: left;
+    color: #FDFBFB;
+
+}
+
+.btn-cta {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: var(--bg-color);
+    text-decoration: none;
+    font-family: var(--font-titles);
+    font-size: 1.3rem;
+    padding: 0.8rem 2.5rem;
+    border-radius: 4px;
+    transition: transform 0.3s, background-color 0.3s;
+}
+
+.btn-cta:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
+
+/* --- 4b. Sección Origen / Nuevo Estándar --- */
+.origin-section {
+    width: 100%;
+    background-color: #F2F2F2; /* Fondo gris claro muy suave idéntico a la maqueta */
+    padding: 4rem 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+.origin-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Divide la sección en dos columnas iguales */
+    gap: 0;
+    width: 100%;
+}
+
+/* Estilos para el contenedor de la imagen */
+.origin-image {
+       display: flex;
+    justify-content: flex-start; /* Empuja la imagen hacia el extremo izquierdo */
+    align-items: center;
+    padding: 0; /* Asegura que no haya espacios internos */
+    margin: 0;
+}
+
+.origin-image img {
+    width: 100%; /* Hace que la imagen se adapte al ancho de su columna */
+    height: 100%; /* Si quieres que cubra todo el alto */
+    object-fit: cover; /* Estira la foto para que cubra todo el bloque sin deformarse */
+    display: block;
+}
+
+/* Estilos para el bloque de contenido escrito */
+.origin-content {
+    text-align: left;
+    padding: 5rem 12% 5rem 8%; /* Añade un espacio elegante alrededor del texto */
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Centra el texto verticalmente con respecto a la imagen */
+    align-items: flex-start;
+}
+
+.origin-subtitle {
+    display: block;
+    font-family: var(--font-titles);
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    color: var(--primary-color); 
+    letter-spacing: 2px;
+    margin-bottom: 0.5rem;
+}
+
+.origin-content h2 {
+    font-family: var(--font-titles);
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-bottom: 1.5rem;
+    line-height: 1.2;
+}
+
+.origin-content p {
+    font-family: var(--font-body);
+    font-size: 1.05rem;
+    line-height: 1.6;
+    color: var(--primary-color); /* Tono de lectura oscuro pero suave */
+}
+
+
+/* --- 5. Sección Características --- */
+.features-section {
+    padding: 6rem 120px;
+    background-color: var(--primary-color);
+    color: #F2F2F2;
+    text-align: center;
+
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 40px; 
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.feature-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    text-align: center;
+}
+
+.features-section h2 {
+    font-size: 2.5rem;
+    color: #FDFBFB;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.features-section .section-subtitle {
+    color: #FDFBFB;
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+.circle-placeholder {
+    width: 120px;
+    height: 120px;
+    border: 2px solid #E0CDB1;
+    background-color:#E0CDB1;
+    border-radius: 50%;
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.feature-item h3 {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #FDFBFB;
+}
+.feature-item p {
+    font-size: 0.95rem;
+    color: #FDFBFB;
+    line-height: 1.5;
+    max-width: 280px; 
+
+}
+
+/* --- 6. Sección Diseño (Estilo Maqueta Contenida) --- */
+.design-section {
+    width: 100%;
+    position: relative;
+    padding: 0 0;
+    overflow: hidden;
+    background-color: #FDFBFB; /* Fondo claro idéntico a la maqueta */
+    text-align: center;
+}
+
+.design-header {
+    position: absolute;
+    top: 60px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    z-index: 30;
+    text-align: center;
+}
+
+.design-header h2 {
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    margin-bottom: 0.5rem;
+}
+
+.design-header .section-subtitle {
+    font-size: 1.1rem;
+    color: var(--primary-color);
+    max-width:700px;
+    margin: 0 auto;
+}
+
+/* Contenedor que centra el bloque interactivo de la imagen */
+.design-display {
+    position: relative;
+    width: 100%;
+}
+
+/* Forzamos a que el contenedor mida exactamente lo mismo que la imagen real */
+.product-showcase {
+    position: relative;
+    width: 100%;
+}
+
+.design-product-img {
+    display: block;
+    width:100%;
+    height: auto;
+    box-shadow: 0 15px 45px rgba(60, 33, 24, 0.08); /* Sombra elegante */
+
+}
+
+/* Contenedor de cada punto interactivo */
+.design-point {
+    position: absolute;
+    transform: translate(-50%, -50%); /* Centrado exacto del pin */
+    z-index: 20;
+}
+
+/* El botón circular con el signo más */
+.pulse-badge {
+    background-color: #FDFBFB;
+    color: var(--primary-color);
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: 2px solid #FDFBFB;
+    font-size: 1.3rem;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    transition: transform 0.2s ease, background-color 0.2s;
+}
+
+.pulse-badge:hover {
+    transform: scale(1.15);
+    background-color: #553428;
+}
+
+/* La tarjeta informativa flotante */
+.design-tooltip {
+    position: absolute;
+    left: 45px; 
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: #FDFBFB;
+    color: var(--primary-color);
+    padding: 1.2rem;
+    border-radius: 12px;
+    width: 250px;
+    text-align: left;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    border: 1px solid rgba(60, 33, 24, 0.1);
+    
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+    z-index: 30;
+}
+
+.design-tooltip h3 {
+    font-family: var(--font-titles);
+    font-size: 1.1rem;
+    margin-bottom: 0.4rem;
+}
+
+.design-tooltip p {
+    font-size: 0.85rem;
+    line-height: 1.4;
+    color: #553428;
+}
+
+/* Estado activo gatillado por JavaScript */
+.design-point.active .design-tooltip {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+
+.design-point.active .pulse-badge {
+    background-color: var(--primary-color);
+    color: #FDFBFB;
+}
+
+
+/* --- 7. SECCIÓN PASOS INTERACTIVOS (Uso con Scroll Pinning) --- */
+.seccion-pasos-wrapper {
+    position: relative;
+    height: 400vh;
+}
+
+.seccion-pasos-sticky {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    background-color: #F2F2F2;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 2rem 8%;
+    overflow: hidden;
+    z-index: 10
+}
+
+.timeline-wrapper {
+    position: relative;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* Contenedor pegajoso a pantalla completa */
+.steps-sticky-container {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.steps-content-wrapper {
+    width: 100%;
+    max-width: 1200px;
+    padding: 0 8%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.seccion-pasos h2 {
+    font-size: 2.5rem; 
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-bottom: 4rem;
+}
+
+/* Contenedor relativo de la línea de progreso */
+.timeline-wrapper {
+    position: relative;
+    width: 100%;
+    margin-top: 1rem;
+}
+
+/* Línea de conexión estática */
+.progress-line {
+    position: absolute;
+    top: 155px; /* Alineada exactamente al centro vertical de los marcos */
+    left: 12.5%;
+    right: 12.5%;
+    height: 4px;
+    background-color: #F2F2F2;
+    z-index: 1;
+}
+
+/* Línea de progreso activa */
+.progress-line-fill {
+    height: 100%;
+    width: 0%; 
+    background-color: var(--primary-color);
+    transition: width 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Cuadrícula horizontal */
+.contenedor-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 30px;
+    position: relative;
+    z-index: 2;
+}
+
+/* Tarjetas individuales */
+.tarjeta-paso {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    opacity: 0.35; /* Atenuado por defecto */
+    transform: translateY(20px);
+    transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+/* Número gigante */
+.numero-paso {
+    font-family: var(--font-titles);
+    font-size: 4.5rem; 
+    font-weight: 900;
+    color: var(--primary-color);
+    line-height: 1.0;
+    margin-bottom: 0.5rem;
+    transition: color 0.6s ease, transform 0.6s ease;
+}
+
+/* Bloque contenedor de la imagen */
+.bloque-imagen-paso {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    max-width: 180px;
+    background-color: transparent; 
+    border-radius: 24px; 
+    margin-bottom: 1.5rem;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 3px solid #EFEBE9;
+    box-shadow: 0 4px 15px rgba(60, 33, 24, 0.02);
+    transition: border-color 0.6s ease, transform 0.6s ease, box-shadow 0.6s ease;
+    position: relative;
+
+}
+
+.bloque-imagen-paso img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.fallback-paso {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle, #FAF7F6 0%, #EFEBE9 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--primary-color);
+    opacity: 0.75;
+}
+
+/* Textos de las descripciones */
+.texto-paso h3 {
+    font-size: 1.25rem; 
+    color: var(--primary-color);
+    margin-bottom: 0.4rem;
+    transition: color 0.6s ease;
+}
+
+.texto-paso p {
+    font-size: 0.9rem; 
+    color: var(--primary-color);
+    line-height: 1.5;
+    transition: color 0.6s ease;
+}
+
+/* ==================== ESTADOS ACTIVOS DE LOS PASOS ==================== */
+.tarjeta-paso.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.tarjeta-paso.active .numero-paso {
+    color: var(--primary-color);
+    transform: scale(1.08);
+}
+
+.tarjeta-paso.active .bloque-imagen-paso {
+    border-color: var(--primary-color);
+    box-shadow: 0 12px 30px rgba(60, 33, 24, 0.12);
+}
+
+.tarjeta-paso.active .texto-paso h3 {
+    color: var(--primary-color);
+    font-weight: 700;
+}
+
+.tarjeta-paso.active .texto-paso p {
+    color:var(--primary-color);
+}
+
+
+/* --- 8. Sección Accesorios --- */
+.accessories-section {
+    padding: 5rem 0;
+    overflow: hidden;
+    display: block !important; 
+}
+
+.carousel-container {
+    padding: 0 120px;
+    width: 100%;
+    display: block !important;
+}
+
+.accessories-carousel {
+    display: flex !important;       
+    flex-direction: row !important; 
+    flex-wrap: nowrap !important;   /* Bloquea la caída vertical de las tarjetas */
+    gap: 3rem;
+    list-style: none;
+    padding: 2rem 0;
+    margin: 0;
+    width: 100%;
+    
+    /* Activación del carrusel nativo */
+    overflow-x: auto !important;    
+    scroll-snap-type: x mandatory;   
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch; 
+    
+    scrollbar-width: thin;
+    scrollbar-color: rgba(60, 33, 24, 0.3) transparent;
+}
+
+/* Forzado de barra para compatibilidad en sistemas Windows */
+.accessories-carousel::-webkit-scrollbar {
+    height: 6px;
+    display: block;
+}
+
+.accessories-carousel::-webkit-scrollbar-thumb {
+    background-color: rgba(60, 33, 24, 0.2);
+    border-radius: 10px;
+}
+
+.accessory-card {
+    flex: 0 0 450px !important;
+    width: 300px !important;
+    background-color: rgba(60, 33, 24, 0.05);
+    padding: 2rem;
+    border-radius: 12px;
+    text-align: center;
+    border: 1px solid rgba(60, 33, 24, 0.15);
+    scroll-snap-align: center;    
+    transition: transform 0.3s ease;
+}
+
+.accessory-card:hover {
+    transform: translateY(-5px);
+}
+
+.accessory-image-wrapper {
+    width: 100%;
+    height: 180px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+/* --- Estilos para las Flechas del Carrusel --- */
+.carousel-wrapper {
+    position: relative; /* Permite que las flechas floten de forma absoluta */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 0 40px; /* Espacio de seguridad para que las flechas no toquen los bordes de la pantalla */
+    box-sizing: border-box;
+}
+
+/* Reducimos el padding del contenedor para darles espacio a los botones */
+.carousel-container {
+    padding: 0 40px !important; 
+    width: 100%;
+}
+
+/* Estilo común para ambos botones de flechas */
+.nav-button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: var(--primary-color);
+    color: var(--bg-color);
+    border: none;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    font-size: 1.2rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 50;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    transition: background-color 0.3s, opacity 0.3s;
+}
+
+.nav-button:hover {
+    opacity: 0.9;
+    background-color: #553428; /* Variación sutil de color al pasar el mouse */
+}
+
+/* Ubicación exacta de cada flecha en los extremos */
+.prev-btn {
+    left: 20px;
+}
+
+.next-btn {
+    right: 20px;
+}
+
+/* Corrección para que los placeholders sigan siendo cuadrados perfectos */
+.accessory-placeholder {
+    width: 180px !important;
+    height: 180px !important;
+    background-color: var(--primary-color);
+    opacity: 0.85;
+    border-radius: 8px;
+    margin: 0 auto;
+} 
+
+
+/* --- 9. Banner Inferior --- */
+.banner-bottom {
+    height: 52vw;
+    min-height: 540px;
+    max-height: 320px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 0 120px;
+    position: relative;
+    box-sizing: border-box;
+    /* Aquí se coloca la foto del auto con la cordillera */
+    background: linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.1)), url('banner-final.jpg') center center /cover no-repeat;
+}
+
+.banner-content {
+    max-width: 680px; 
+    z-index: 10;
+}
+.banner-content h2 {
+font-family: var(--font-titles);
+    font-size: clamp(2.5rem, 5vw, 4.5rem);
+    color: #FFFFFF;      
+    text-align: left; 
+    line-height: 1.1;
+}
+
+/* --- 10. Footer --- */
+.footer {
+    background:var(--primary-color);
+    color:var(--bg-color);
+    padding: 70px 8%;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 60px;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 1.8rem;
+    margin-bottom: 12px;
+}
+
+.footer-phrase {
+    color:var(--bg-color);
+    max-width: 250px;
+    line-height: 1.6;
+}
+
+.footer-links h3,
+.footer-social h3 {
+    margin-bottom: 18px;
+    font-size: 1rem;
+}
+
+.footer-links ul,
+.footer-social ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li,
+.footer-social li {
+    margin-bottom: 10px;
+}
+
+.footer a {
+    color: var(--bg-color);
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer a:hover {
+    color: var(--bg-color)
+}
+
+.footer-bottom {
+    border-top: 1px solid var(--primary-color);
+    margin-top: 50px;
+    padding-top: 25px;
+    text-align: center;
+    color: var(--bg-color);
+    font-size: 0.9rem;
+}
+
+/* --- 11. Adaptabilidad Móvil (CORREGIDA Y COMPACTA) --- */
+
+@media (max-width: 768px) {
+
+    .main-header, 
+    .hero-section,
+    .design-section,
+    .steps-section,
+    .accessories-section {
+        padding-left: 20px !important;
+        padding-right: 20px !important;
+    }
+    
+    .nav-bar {
+        display: none; 
+    }
+
+    .hero-content h1 {
+        font-size: 3.5rem;
+    }
+
+    .step-card, .step-card.reverse {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .accessories-grid {
+        flex-direction: column;
+        gap: 2rem;
+    }
+
+    .banner-content h2 {
+        font-size: 2.5rem;
+    }
+
+    .carousel-container {
+        padding: 0 20px !important; 
+    }
+    
+    .accessory-card {
+        flex: 0 0 260px; 
+    }
+@media (max-width: 768px) {
+    /* ... tus estilos móviles anteriores ... */}
+    
+    .contenedor-grid {
+        grid-template-columns: repeat(2, 1fr); /* En móviles se transforma en una cuadrícula de 2x2 */
+        gap: 30px;
+    }
+    
+    .texto-paso h3 {
+        font-size: 5rem;
+    }
+    
+    
+}
+
+

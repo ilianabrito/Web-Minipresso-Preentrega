@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minipresso GR</title>
+    <!-- Importación de Tipografías desde Google Fonts -->
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Roboto:wght@300;400;500&family=Staatliches&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- 1. Header / Navegación -->
+    <header class="main-header">
+        <div class="logo">
+            <img src="logo-wacaco.png" alt="Wacaco logo">
+        </div>
+        <nav class="nav-bar">
+            <ul>
+                 <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#caracteristicas">Características</a></li>
+                <li><a href="#diseno">Diseño</a></li>
+                <li><a href="#uso">Uso</a></li>
+                <li><a href="#accesorios">Accesorios</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- 2. Sección Hero (Portada principal) -->
+    <section class="hero-section" id="inicio">
+        <div class="hero-content">
+            <h1>LLEVÁ TU <br>CAFÉ CON VOS</h1>
+            <p>Una cafetera portátil diseñada para disfrutar tu café en cualquier lugar.</p>
+            <a href="#caracteristicas" class="btn-cta">Conoce Minipresso</a>
+        </div>
+    </section>
+
+<!-- ==================== SECCIÓN ORIGEN / ESTÁNDAR ==================== -->
+<section id="origen" class="origin-section">
+  <div class="origin-container">
+    <div class="origin-image">
+      <img src="minipresso-mano.png" alt="Minipresso en la mano" class="img-fluid">
+    </div>
+    
+    <!-- Columna Derecha: Bloque de Textos -->
+    <div class="origin-content">
+      <h2>Un nuevo estándar</h2>
+      <p>
+        En 2014, la Minipresso dio origen a Wacaco. Como el primer producto de la marca, redefinió la forma de disfrutar un espresso fuera de casa gracias a su diseño compacto y su sistema de presión manual, convirtiéndose en un referente del café portátil.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+
+    <!-- 3. Sección Características (Círculos) -->
+    <section class="features-section" id="caracteristicas">
+        <h2>Diseñada para adaptarse a vos</h2>
+        <p class="section-subtitle">Más que una cafetera portátil, Minipresso GR se adapta a tu estilo de vida.</p>
+        
+        <div class="features-grid">
+            <div class="feature-item">
+                <div class="circle-placeholder"></div>
+                <h3>Diseño compacto</h3>
+                <p>Su tamaño reducido facilita el transporte a todo lugar</p>
+            </div>
+            <div class="feature-item">
+                <div class="circle-placeholder"></div>
+                <h3>Sin límites</h3>
+                <p>Prepará café donde quieras sin enchufes o baterías</p>
+            </div>
+            <div class="feature-item">
+                <div class="circle-placeholder"></div>
+                <h3>Control total</h3>
+                <p>Elegí tu café favorito y prepará cada taza a tu gusto</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Sección El Clave de su Diseño -->
+   <section id="diseno" class="design-section">
+    <div class="design-header">
+  <h2>La clave de su diseño</h2>
+  <p class="section-subtitle">Cada elemento cumple una función esencial en la experiencia de Minipresso.</p>
+  </div>
+
+  <div class="design-display">
+    <div class="product-showcase">
+      <!-- Imagen de fondo de la cafetera -->
+      <img src="estructura-minipresso.png" alt="Estructura interna Minipresso" class="design-product-img">
+
+      <!-- Punto 1: Filtro -->
+      <div class="design-point" style="top: 35%; left: 54%;">
+        <button class="pulse-badge" aria-label="Ver info de Filtro">+</button>
+        <div class="design-tooltip">
+          <h3>Filtro</h3>
+          <p>Diseñado para utilizar café molido, ofrece mayor libertad para elegir cómo preparar cada taza.</p>
+        </div>
+      </div>
+
+      <!-- Punto 2: Pistón -->
+      <div class="design-point" style="top: 50%; left: 47%;">
+        <button class="pulse-badge" aria-label="Ver info de Pistón">+</button>
+        <div class="design-tooltip">
+          <h3>Pistón</h3>
+          <p>Genera la presión necesaria para extraer un espresso equilibrado y de calidad, sin depender de electricidad.</p>
+        </div>
+      </div>
+
+      <!-- Punto 3: Depósito de Agua -->
+      <div class="design-point" style="top: 70%; left: 53%;">
+        <button class="pulse-badge" aria-label="Ver info de Tanque">+</button>
+        <div class="design-tooltip">
+          <h3>Depósito de agua</h3>
+          <p>Integra el agua necesaria para cada extracción, facilitando una preparación práctica en cualquier lugar.</p>
+        </div>
+      </div>
+
+      <!-- Punto 4: Taza incorporada -->
+      <div class="design-point" style="top: 82%; left: 41%;">
+        <button class="pulse-badge" aria-label="Ver info de Taza">+</button>
+        <div class="design-tooltip">
+          <h3>Taza integrada</h3>
+          <p>La tapa funciona también como taza, optimizando el espacio y mejorando la portabilidad del producto.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+    <!-- ==================== SECCIÓN PASOS INTERACTIVA (USO - PINNING) ==================== -->
+    <section class="seccion-pasos-wrapper" id="uso">
+    <!-- El contenedor que se queda fijo -->
+    <div class="seccion-pasos-sticky">
+        <h2>Prepará tu café en 4 pasos</h2>
+        
+        <div class="timeline-wrapper">
+            <div class="progress-line">
+                <div class="progress-line-fill" id="progressFill"></div>
+            </div>
+
+                    <div class="contenedor-grid">
+                        <!-- Paso 1 -->
+                        <div class="tarjeta-paso" data-step="1">
+                            <div class="numero-paso">1</div>
+                            <div class="bloque-imagen-paso">
+                                <img src="paso1.gif" alt="Añadir café molido" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                                <div class="fallback-paso">
+                                    
+                                </div>
+                            </div>
+                            <div class="texto-paso">
+                                <h3>Añadí café</h3>
+                                <p>Llena el filtro con café molido</p>
+                            </div>
+                        </div>
+
+                        <!-- Paso 2 -->
+                        <div class="tarjeta-paso" data-step="2">
+                            <div class="numero-paso">2</div>
+                            <div class="bloque-imagen-paso">
+                                <img src="paso2.gif" alt="Agregar agua caliente" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                                <div class="fallback-paso">
+                                    <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.5">
+                                
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="texto-paso">
+                                <h3>Agregá agua</h3>
+                                <p>Vierte agua en el depósito</p>
+                            </div>
+                        </div>
+
+                        <!-- Paso 3 -->
+                        <div class="tarjeta-paso" data-step="3">
+                            <div class="numero-paso">3</div>
+                            <div class="bloque-imagen-paso">
+                                <img src="paso3.gif" alt="Aplica y bombea presión" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                                <div class="fallback-paso">
+                                    <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.5">
+                                       
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="texto-paso">
+                                <h3>Aplica presión</h3>
+                                <p>Desbloquea y bombea el pistón</p>
+                            </div>
+                        </div>
+
+                        <!-- Paso 4 -->
+                        <div class="tarjeta-paso" data-step="4">
+                            <div class="numero-paso">4</div>
+                            <div class="bloque-imagen-paso">
+                                <img src="paso4.gif" alt="Disfrutar el café" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                                <div class="fallback-paso">
+                                    <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.5">
+                                       
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="texto-paso">
+                                <h3>Disfrutá tu café</h3>
+                                <p>Sirve y disfruta donde quieras</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </section>
+
+
+        </div>
+    </section>
+    <!-- 6. Sección Accesorios con Flechas de Navegación -->
+    <section class="accessories-section" id="accesorios">
+        <h2>Llevá tu experiencia más lejos</h2>
+        <p class="section-subtitle">Amplía las posibilidades de tu Minipresso GR con accesorios para cada momento.</p>
+        
+        <!-- Nuevo contenedor para agrupar las flechas y las tarjetas -->
+        <div class="carousel-wrapper">
+            
+            <!-- Botón Flecha Izquierda -->
+            <button class="nav-button prev-btn" onclick="document.querySelector('.accessories-carousel').scrollBy({left: -350, behavior: 'smooth'})">&#10094;</button>
+            
+            <div class="carousel-container">
+                <ul class="accessories-carousel">
+                    
+                    <!-- Tarjeta 1 -->
+                    <li class="accessory-card">
+                        <div class="accessory-image-wrapper">
+                            <div class="accessory-placeholder"></div>
+                        </div>
+                        <h4>Minipresso Tank+</h4>
+                        <p>Un tanque de agua grande para preparar espressos lungo.</p>
+                    </li>
+                    
+                    <!-- Tarjeta 2 -->
+                    <li class="accessory-card">
+                        <div class="accessory-image-wrapper">
+                            <div class="accessory-placeholder"></div>
+                        </div>
+                        <h4>Minipresso Case</h4>
+                        <p>Funda rígida e impermeable para proteger tu cafetera en tus viajes.</p>
+                    </li>
+
+                    <!-- Tarjeta 3 -->
+                    <li class="accessory-card">
+                        <div class="accessory-image-wrapper">
+                            <div class="accessory-placeholder"></div>
+                        </div>
+                        <h4>Minipresso Kit</h4>
+                        <p>Vaso térmico aislado al vacío para mantener tu café caliente por horas.</p>
+                    </li>
+                    
+                </ul>
+            </div>
+
+            <!-- Botón Flecha Derecha -->
+            <button class="nav-button next-btn" onclick="document.querySelector('.accessories-carousel').scrollBy({left: 350, behavior: 'smooth'})">&#10095;</button>
+
+        </div>
+    </section>
+
+
+    <!-- 7. Sección Banner Final -->
+    <section class="banner-bottom">
+        <div class="banner-content">
+            <h2>LISTA PARA ACOMPAÑARTE DONDE VAYAS.</h2>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+    <div class="footer-container">
+
+        <div class="footer-brand">
+            <h2 class="logo">MINIPRESSO GR</h2>
+            <p class="footer-phrase">
+                Espresso de calidad en cualquier lugar.
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <h3>Navegación</h3>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#caracteristicas">Características</a></li>
+                <li><a href="#diseno">Diseño</a></li>
+                <li><a href="#uso">Uso</a></li>
+                <li><a href="#accesorios">Accesorios</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-social">
+            <h3>Seguinos</h3>
+            <ul>
+                <li><a href="https://www.instagram.com/wacaco" target="_blank">Instagram</a></li>
+                <li><a href="https://www.facebook.com/wacaco" target="_blank">Facebook</a></li>
+                <li><a href="https://www.youtube.com/@WacacoCompany" target="_blank">YouTube</a></li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Minipresso GR. Proyecto académico sin fines comerciales.</p>
+    </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
